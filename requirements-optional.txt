@@ -1,0 +1,3 @@
+# Opsional (hanya Windows): kontrol media sistem (SMTC / tombol media di layar kunci).
+# Dipasang terpisah karena belum tersedia untuk semua versi Python; kegagalannya tidak menghentikan build.
+winsdk; sys_platform == "win32"

@@ -1,0 +1,4 @@
+# Wajib
+PySide6>=6.8        # 6.8+ diperlukan untuk QAudioBufferOutput (spektrum & Equalizer)
+mutagen>=1.47       # baca/tulis tag audio
+numpy>=1.26         # DSP Equalizer (tanpa numpy aplikasi tetap jalan, Equalizer nonaktif)

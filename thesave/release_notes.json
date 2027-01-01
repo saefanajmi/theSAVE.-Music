@@ -1,0 +1,717 @@
+{
+  "app": "theSAVE. Music",
+  "developer": "Sm.Project",
+  "copyright": "© 2026 Saef Media Publication",
+  "releases": [
+    {
+      "version": "0.2.0",
+      "date": "2026-12-22",
+      "title": {
+        "id": "Antrean lebih rapi, hapus lebih aman & build portable",
+        "en": "Tidier queue, safer delete & portable build"
+      },
+      "summary": {
+        "id": "Lagu selesai keluar dari antrean, file dihapus ke Recycle Bin, dan ada versi portable.",
+        "en": "Finished songs leave the queue, deleted files go to the Recycle Bin, and a portable edition is available."
+      },
+      "sections": [
+        {
+          "title": {
+            "id": "Perubahan",
+            "en": "Changes"
+          },
+          "items": [
+            {
+              "id": "Lagu yang selesai diputar kini hilang dari antrean (kecuali saat mode ulang aktif).",
+              "en": "Finished songs are now removed from the queue (except when repeat is on)."
+            },
+            {
+              "id": "Tanda \"Baru\" hilang saat lagu album diputar, termasuk dari Putar Berikutnya atau Putar Nanti.",
+              "en": "The \"New\" badge clears when a song from the album plays, including via Play Next or Play Later."
+            },
+            {
+              "id": "Hapus file dari disk kini memindahkannya ke Recycle Bin.",
+              "en": "Deleting from disk now moves files to the Recycle Bin."
+            },
+            {
+              "id": "Menu Tentang dipindah ke menu utama.",
+              "en": "About moved to the main menu."
+            },
+            {
+              "id": "Menu build: Portable, Installer, atau Keduanya.",
+              "en": "Build menu: Portable, Installer, or Both."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Perbaikan",
+            "en": "Fixes"
+          },
+          "items": [
+            {
+              "id": "Putar Berikutnya atau Putar Nanti tidak lagi menimpa sisa antrean setelah pemutaran berhenti.",
+              "en": "Play Next or Play Later no longer overwrites the remaining queue after playback stops."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.1.9",
+      "date": "2026-12-16",
+      "title": {
+        "id": "Startup lebih tanggap & installer baru",
+        "en": "Faster startup checks & new installer"
+      },
+      "summary": {
+        "id": "Pemuatan pustaka tidak lagi mengecek drive yang terputus file demi file, dan installer tampil dengan tema gelap.",
+        "en": "Library loading no longer checks a disconnected drive file by file, and the installer has a dark theme."
+      },
+      "sections": [
+        {
+          "title": {
+            "id": "Perbaikan",
+            "en": "Fixes"
+          },
+          "items": [
+            {
+              "id": "Jendela tidak lagi tertahan lama oleh pengecekan tiap lagu di drive yang lambat atau terputus.",
+              "en": "The window is no longer held up by checking every song on a slow or disconnected drive."
+            },
+            {
+              "id": "Lama startup dicatat di log; bila lebih dari 15 detik, posisi yang macet ditulis ke startup_hang.txt.",
+              "en": "Startup time is logged; if it exceeds 15 seconds, the stuck position is written to startup_hang.txt."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Installer",
+            "en": "Installer"
+          },
+          "items": [
+            {
+              "id": "Tampilan installer baru bertema gelap dengan gambar dan halaman sambutan theSAVE. Music.",
+              "en": "New dark installer design with theSAVE. Music artwork and a welcome page."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Visualizer",
+            "en": "Visualizer"
+          },
+          "items": [
+            {
+              "id": "Gaya Ambient dan Partikel diganti dengan Medan Spektrum 3D dan Bola Spektrum 3D yang benar-benar mengikuti data audio.",
+              "en": "The Ambient and Particles styles were replaced by the 3D Spectrum Terrain and 3D Spectrum Sphere styles, which follow the audio data directly."
+            },
+            {
+              "id": "Medan Spektrum 3D: permukaan jaring berperspektif (frekuensi, waktu, amplitudo) dengan kamera yang berayun pelan.",
+              "en": "3D Spectrum Terrain: a perspective mesh surface (frequency, time, amplitude) with a gently swaying camera."
+            },
+            {
+              "id": "Bola Spektrum 3D: bola jaring berputar; lintang = frekuensi, bujur = riwayat waktu, permukaan menonjol sesuai amplitudo.",
+              "en": "3D Spectrum Sphere: a rotating wireframe sphere; latitude = frequency, longitude = time history, surface bulges with amplitude."
+            },
+            {
+              "id": "Pilihan lama (Ambient/Partikel) otomatis dialihkan ke gaya 3D yang menggantikannya. Denyut cahaya banner yang dulu ikut gaya Ambient dihapus.",
+              "en": "Saved Ambient/Particles choices are automatically moved to their 3D replacements. The banner glow pulse that came with the Ambient style was removed."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Bahasa",
+            "en": "Language"
+          },
+          "items": [
+            {
+              "id": "Pada pemakaian pertama (instalasi baru), aplikasi kini berbahasa Inggris secara bawaan, sama seperti installer. Bahasa tetap bisa diganti lewat Pengaturan > Bahasa; pilihan yang sudah tersimpan tidak berubah.",
+              "en": "On first run (new installation) the app now defaults to English, matching the installer. You can still switch in Settings > Language; an already saved choice is unchanged."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.1.8",
+      "date": "2026-12-14",
+      "title": {
+        "id": "Tombol halaman melayang",
+        "en": "Floating page buttons"
+      },
+      "summary": {
+        "id": "Tombol halaman Baru Ditambahkan kini hanya muncul saat scroll mentok ke bawah, di pojok kanan bawah.",
+        "en": "The Recently Added page buttons now appear only when you scroll to the bottom, in the bottom-right corner."
+      },
+      "sections": [
+        {
+          "title": {
+            "id": "Pustaka",
+            "en": "Library"
+          },
+          "items": [
+            {
+              "id": "Tombol halaman Baru Ditambahkan berupa panel melayang di pojok kanan bawah dan baru tampil ketika scroll mentok ke bawah.",
+              "en": "The Recently Added page buttons are a floating panel in the bottom-right corner that shows only once you reach the bottom."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Perbaikan",
+            "en": "Fixes"
+          },
+          "items": [
+            {
+              "id": "Saat aplikasi dibuka, kartu album tidak lagi tampak berpindah-pindah mencari posisi: jendela ditutup warna latar sampai ukuran dan tata letak grid stabil.",
+              "en": "On startup the album cards no longer appear to hunt for their position: the window stays covered until its size and grid layout are stable."
+            },
+            {
+              "id": "Efek animasi tidak lagi berkedip: pemudaran jendela dan perpindahan halaman memakai lapisan warna di dalam jendela, bukan efek opasitas yang memaksa penggambaran ulang.",
+              "en": "Animation effects no longer flicker: window and page fades use an in-window colour layer instead of opacity effects that force a redraw."
+            },
+            {
+              "id": "Halaman Artis & Genre: sampul album tidak lagi bergoyang saat berganti artis atau saat halaman pertama kali dibuka (tinggi tiap blok album dan ukuran isi dihitung sekaligus), dan jendela putih sesaat saat berganti artis sudah dihilangkan.",
+              "en": "Artists & Genres pages: album covers no longer jiggle when switching artist or when the page is first opened (each album block's height and the content size are computed at once), and the brief white window flash when switching artist is gone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.1.7",
+      "date": "2026-12-14",
+      "title": {
+        "id": "Metadata ala iTunes",
+        "en": "iTunes-style metadata"
+      },
+      "summary": {
+        "id": "Artis Album dan detail metadata baru, serta label kualitas dengan bitrate asli.",
+        "en": "Album Artist and new metadata details, plus a quality label showing the real bitrate."
+      },
+      "sections": [
+        {
+          "title": {
+            "id": "Pustaka",
+            "en": "Library"
+          },
+          "items": [
+            {
+              "id": "Baru Ditambahkan kini dibagi per halaman, 72 album per halaman, terbaru lebih dulu.",
+              "en": "Recently Added is now split into pages of 72 albums, newest first."
+            },
+            {
+              "id": "Album yang baru ditambahkan diberi label BARU sampai dibuka atau diputar.",
+              "en": "Newly added albums carry a NEW badge until they are opened or played."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Metadata",
+            "en": "Metadata"
+          },
+          "items": [
+            {
+              "id": "Edit album dan lagu kini memiliki Artis Album, Komposer, Pengelompokan, Komentar, nomor disc, total trek, dan tanda kompilasi (BPM di edit lagu).",
+              "en": "Album and track editors now have Album Artist, Composer, Grouping, Comments, disc number, total tracks and a compilation flag (BPM in the track editor)."
+            },
+            {
+              "id": "Halaman Artis dikelompokkan menurut Artis Album, sehingga lagu featuring tetap menyatu.",
+              "en": "The Artists page groups by Album Artist, so featured tracks stay together."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Kualitas audio",
+            "en": "Audio quality"
+          },
+          "items": [
+            {
+              "id": "Label kualitas kini berupa format dan bitrate, mis. MP3 • 320 kbps.",
+              "en": "The quality label now shows format and bitrate, e.g. MP3 • 320 kbps."
+            },
+            {
+              "id": "Bitrate M4A dihitung dari data audio sebenarnya, bukan angka target di header.",
+              "en": "M4A bitrate is calculated from the actual audio data instead of the header's target value."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Perbaikan",
+            "en": "Fixes"
+          },
+          "items": [
+            {
+              "id": "Menyimpan metadata album tidak lagi menimpa artis tiap lagu dengan gabungan semua artis.",
+              "en": "Saving album metadata no longer overwrites each track's artist with a combined list."
+            },
+            {
+              "id": "Total trek yang sudah ada tidak lagi hilang saat menyimpan.",
+              "en": "An existing total track count is no longer lost when saving."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.1.6",
+      "date": "2026-12-11",
+      "title": {
+        "id": "Visualizer Pita Gelombang",
+        "en": "Wave Ribbon visualizer"
+      },
+      "summary": {
+        "id": "Gaya visualizer ke-12 ditambahkan sehingga daftar gaya terisi penuh.",
+        "en": "A 12th visualizer style has been added, completing the style grid."
+      },
+      "sections": [
+        {
+          "title": {
+            "id": "Visualizer",
+            "en": "Visualizer"
+          },
+          "items": [
+            {
+              "id": "Gaya baru Pita Gelombang di Pengaturan Studio > Visualisasi: gelombang audio kiri-kanan digambar sebagai pita terisi yang dicerminkan terhadap garis tengah.",
+              "en": "New Wave Ribbon style in Studio Settings > Visualizer: the left/right audio waveform is drawn as a filled ribbon mirrored around the center line."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.1.5",
+      "date": "2026-12-07",
+      "title": {
+        "id": "Perpindahan halaman lebih tenang",
+        "en": "Calmer page transitions"
+      },
+      "summary": {
+        "id": "Perpindahan halaman kini hanya memudar tanpa bergeser, termasuk antar menu yang memakai halaman sama.",
+        "en": "Page changes now simply fade without any movement, including between menus that share a page."
+      },
+      "sections": [
+        {
+          "title": {
+            "id": "Animasi",
+            "en": "Animations"
+          },
+          "items": [
+            {
+              "id": "Perpindahan halaman (Album, Artis, Genre, detail album, dll.) kini hanya fade, tidak lagi naik sedikit.",
+              "en": "Page transitions (Albums, Artists, Genres, album detail, etc.) now only fade instead of rising slightly."
+            },
+            {
+              "id": "Perpindahan Baru Ditambahkan <-> Album, Semua Lagu <-> Lagu Disukai, dan antar playlist kini memakai efek fade seperti halaman lainnya.",
+              "en": "Switching Recently Added <-> Albums, All Songs <-> Liked Songs and between playlists now uses the same fade as other pages."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Perbaikan",
+            "en": "Fixes"
+          },
+          "items": [
+            {
+              "id": "Sampul album tidak lagi berkedip saat membuka halaman Artis dan Genre; tampilan hanya dibangun ulang bila datanya benar-benar berubah.",
+              "en": "Album covers no longer flicker when opening the Artists and Genres pages; the view is only rebuilt when its data actually changes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.1.4",
+      "date": "2026-12-07",
+      "title": {
+        "id": "11 gaya visualizer",
+        "en": "11 visualizer styles"
+      },
+      "summary": {
+        "id": "Visualizer banner album kini punya banyak gaya yang bisa diganti di Pengaturan Studio.",
+        "en": "The album banner visualizer now has many styles you can switch in Studio Settings."
+      },
+      "sections": [
+        {
+          "title": {
+            "id": "Visualizer",
+            "en": "Visualizer"
+          },
+          "items": [
+            {
+              "id": "Pengaturan Studio > tab Visualisasi: pilih gaya Bar, Bar Cermin, LED, Kurva Halus, Melingkar, Oscilloscope, Oscilloscope Stereo, VU Meter, Spectrogram, Ambient, atau Partikel, lengkap dengan pratinjau langsung.",
+              "en": "Studio Settings > Visualizer tab: pick Bars, Mirror Bars, LED, Smooth Curve, Circular, Oscilloscope, Stereo Oscilloscope, VU Meter, Spectrogram, Ambient or Particles, with a live preview."
+            },
+            {
+              "id": "Gaya Ambient juga memberi denyut cahaya pada banner album mengikuti bass.",
+              "en": "The Ambient style also pulses the album banner's glow with the bass."
+            },
+            {
+              "id": "Pilihan gaya tersimpan; visualizer tetap bisa dimatikan lewat Pengaturan > Spektrum Audio.",
+              "en": "Your style choice is saved; the visualizer can still be turned off in Settings > Audio Spectrum."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.1.3",
+      "date": "2026-12-07",
+      "title": {
+        "id": "Efek animasi yang lebih hidup",
+        "en": "More lively animations"
+      },
+      "summary": {
+        "id": "Menambahkan animasi halus di seluruh antarmuka: perpindahan halaman, hover, drawer, dan pergantian sampul. Semuanya bisa dimatikan.",
+        "en": "Adds smooth animations across the interface: page transitions, hover, the side drawer and cover changes. All of it can be turned off."
+      },
+      "sections": [
+        {
+          "title": {
+            "id": "Animasi baru",
+            "en": "New animations"
+          },
+          "items": [
+            {
+              "id": "Perpindahan halaman (Album, Artis, Genre, detail album, dll.) kini memudar masuk sambil naik sedikit.",
+              "en": "Page changes (Albums, Artists, Genres, album detail, etc.) now fade in while rising slightly."
+            },
+            {
+              "id": "Tombol dan item sidebar berpindah warna dengan halus saat di-hover, ditekan, atau aktif; ikon sedikit mengecil saat ditekan dan \"membal\" saat berganti (mis. putar/jeda, suka).",
+              "en": "Buttons and sidebar items blend colors smoothly on hover, press or activation; icons shrink slightly when pressed and bounce when they change (e.g. play/pause, like)."
+            },
+            {
+              "id": "Item sidebar aktif mendapat penanda aksen di kiri yang tumbuh dari tengah.",
+              "en": "The active sidebar item gets an accent marker on the left that grows from the center."
+            },
+            {
+              "id": "Kartu album: tombol putar muncul dengan fade dan naik, lapisan gelap sampul memudar halus.",
+              "en": "Album cards: the play button fades in and rises, and the dark cover overlay fades smoothly."
+            },
+            {
+              "id": "Panel Antrean/Lirik meluncur masuk dari kanan; pergantian tab di dalamnya memudar.",
+              "en": "The Queue/Lyrics panel slides in from the right; switching tabs inside it cross-fades."
+            },
+            {
+              "id": "Sampul pada bilah pemutar dan mini player berganti dengan crossfade.",
+              "en": "The cover in the player bar and mini player changes with a cross-fade."
+            },
+            {
+              "id": "Sorotan baris pada tabel lagu memudar masuk dan keluar, dan jendela memudar saat pertama dibuka.",
+              "en": "Row highlights in track tables fade in and out, and the window fades in when first opened."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Pengaturan",
+            "en": "Settings"
+          },
+          "items": [
+            {
+              "id": "Menu baru Pengaturan > Efek Animasi untuk mengaktifkan atau menonaktifkan semua animasi (berguna di komputer yang lambat). Pilihan tersimpan.",
+              "en": "New Settings > Animation Effects menu to enable or disable all animations (useful on slower computers). The choice is saved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.1.2",
+      "date": "2026-12-03",
+      "title": {
+        "id": "Penyederhanaan menu klik kanan",
+        "en": "Simpler right-click menu"
+      },
+      "summary": {
+        "id": "Menghapus tombol Tidak Suka dan merapikan teks menu agar tidak bercampur dua bahasa.",
+        "en": "Removes the Dislike button and tidies menu text so it no longer mixes two languages."
+      },
+      "sections": [
+        {
+          "title": {
+            "id": "Perubahan",
+            "en": "Changes"
+          },
+          "items": [
+            {
+              "id": "Tombol Tidak Suka dihapus dari menu klik kanan album karena tidak diperlukan.",
+              "en": "The Dislike button was removed from the album right-click menu as it is not needed."
+            },
+            {
+              "id": "Pilihan \"Putar Berikutnya\" kini hanya memakai satu bahasa, tanpa tulisan \"(Play Next)\" di sampingnya.",
+              "en": "The \"Play Next\" option no longer shows a second language beside it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.1.1",
+      "date": "2026-11-28",
+      "title": {
+        "id": "Perbaikan crash & suara hilang",
+        "en": "Crash & audio dropout fixes"
+      },
+      "summary": {
+        "id": "Memperbaiki aplikasi yang sering crash saat memutar musik dan suara yang hilang sendiri, terutama saat Equalizer aktif.",
+        "en": "Fixes frequent crashes during playback and audio that cut out on its own, especially while the Equalizer is active."
+      },
+      "sections": [
+        {
+          "title": {
+            "id": "Stabilitas audio",
+            "en": "Audio stability"
+          },
+          "items": [
+            {
+              "id": "Output audio Equalizer kini dipantau: bila QAudioSink berhenti atau error (mis. perangkat berganti), sink dibuka ulang otomatis; bila terus gagal, audio asli dipulihkan.",
+              "en": "The Equalizer's audio output is now monitored: if the QAudioSink stops or errors (e.g. the device changes), it is reopened automatically; if it keeps failing, the original audio is restored."
+            },
+            {
+              "id": "Headset/Bluetooth yang dicabut atau perangkat output yang berganti tidak lagi membuat suara hilang selamanya saat Equalizer aktif.",
+              "en": "Unplugging a headset/Bluetooth or switching the output device no longer leaves the audio silent when the Equalizer is on."
+            },
+            {
+              "id": "Menyeret slider posisi tidak lagi me-restart sink puluhan kali per detik (penyebab crash); lompatan beruntun digabung dan seek dibatasi lajunya.",
+              "en": "Dragging the seek slider no longer restarts the sink dozens of times per second (a crash cause); consecutive jumps are merged and seeking is rate-limited."
+            },
+            {
+              "id": "Lonjakan buffer sesaat tidak lagi mematikan Equalizer secara permanen; Equalizer hanya dimatikan bila masalah berulang, dan dicoba lagi saat pengguna mengubah Equalizer atau perangkat.",
+              "en": "A momentary buffer burst no longer disables the Equalizer permanently; it is only disabled when the problem repeats, and retried when the user changes the Equalizer or the device."
+            },
+            {
+              "id": "Buffer QAudioSink diperbesar (400 ms) agar tahan terhadap jeda singkat thread antarmuka.",
+              "en": "The QAudioSink buffer was enlarged (400 ms) to tolerate brief UI-thread stalls."
+            },
+            {
+              "id": "Pengambilan sampel spektrum memakai numpy dan penerima buffer audio tidak pernah melempar exception, sehingga beban thread antarmuka lebih ringan.",
+              "en": "Spectrum sampling uses numpy and the audio buffer slot never raises, reducing UI-thread load."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Menu klik kanan album",
+            "en": "Album right-click menu"
+          },
+          "items": [
+            {
+              "id": "Tambahkan ke Playlist, Putar, Acak, Putar Berikutnya, Putar Nanti, Buat Stasiun, Info Album, Suka, Tidak Suka, dan Hapus dari Pustaka.",
+              "en": "Add to Playlist, Play, Shuffle, Play Next, Play Later, Create Station, Album Info, Love, Dislike, and Delete from Library."
+            },
+            {
+              "id": "Berlaku di halaman Album (klik kanan di mana saja pada kartu), halaman Artis & Genre, dan sampul detail album; bekerja untuk banyak album terpilih sekaligus.",
+              "en": "Works on the Album page (right-click anywhere on a card), the Artists & Genres pages and the album detail cover; supports multiple selected albums."
+            },
+            {
+              "id": "Lagu bertanda Tidak Suka dilewati saat acak dan stasiun, dan tampil redup dengan tanda ⊘ di daftar lagu.",
+              "en": "Tracks marked Dislike are skipped in shuffle and stations, and appear dimmed with a ⊘ mark in track lists."
+            },
+            {
+              "id": "Seret gambar ke kartu album untuk mengganti sampulnya (dengan konfirmasi; sampul ditulis ke semua lagu album).",
+              "en": "Drag an image onto an album card to replace its cover (with confirmation; the cover is written to every track in the album)."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Foto profil Artis & Genre",
+            "en": "Artist & Genre profile photos"
+          },
+          "items": [
+            {
+              "id": "Klik kanan baris mana pun di daftar Artis atau Genre, termasuk \"Semua Artis\"/\"Semua Genre\", untuk Unggah atau Hapus Foto Profil; foto dipotong bulat otomatis.",
+              "en": "Right-click any row in the Artists or Genres list, including \"All Artists\"/\"All Genres\", to Upload or Remove a profile photo; photos are cropped to a circle automatically."
+            },
+            {
+              "id": "Klik kanan artis atau genre juga menyediakan Putar, Acak, Putar Berikutnya, dan Putar Nanti.",
+              "en": "Right-clicking an artist or genre also offers Play, Shuffle, Play Next, and Play Later."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Pengaturan",
+            "en": "Settings"
+          },
+          "items": [
+            {
+              "id": "Submenu \"Info\" di Pengaturan diganti menjadi \"Tentang\" (\"About\" dalam bahasa Inggris).",
+              "en": "The \"Info\" submenu in Settings is now \"About\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-11-26",
+      "title": {
+        "id": "Rilis stabil pertama",
+        "en": "First stable release"
+      },
+      "summary": {
+        "id": "Versi stabil pertama theSAVE. Music: pemutar musik lokal dengan pustaka otomatis, kontrol audio lengkap, lirik tersinkronisasi, dan antarmuka dua bahasa.",
+        "en": "The first stable release of theSAVE. Music: a local music player with an automatic library, full audio controls, synced lyrics, and a bilingual interface."
+      },
+      "sections": [
+        {
+          "title": {
+            "id": "Pustaka & Pemindaian",
+            "en": "Library & Scanning"
+          },
+          "items": [
+            {
+              "id": "Pustaka tersimpan otomatis di SQLite lengkap dengan cache sampul album.",
+              "en": "The library is saved automatically in SQLite, including an album artwork cache."
+            },
+            {
+              "id": "Pindai ulang cerdas berbasis waktu ubah file (mtime): hanya file baru atau berubah yang dibaca ulang.",
+              "en": "Smart rescan based on file modification time (mtime): only new or changed files are re-read."
+            },
+            {
+              "id": "Pengelola Folder Terpantau (Watched Folders) dengan tombol Pindai Ulang. Pemindaian otomatis saat aplikasi dibuka bersifat opsional dan mati secara bawaan.",
+              "en": "Watched Folders manager with a Rescan button. Automatic scanning at startup is optional and off by default."
+            },
+            {
+              "id": "Jalur file diseragamkan dan migrasi database menggabungkan lagu ganda; cadangan database dibuat lebih dulu.",
+              "en": "File paths are normalized and the database migration merges duplicate tracks; a database backup is made first."
+            },
+            {
+              "id": "Mode portabel: data disimpan di folder data di samping program bila berkas portable.flag ada.",
+              "en": "Portable mode: data is kept in a data folder next to the program when a portable.flag file is present."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Audio",
+            "en": "Audio"
+          },
+          "items": [
+            {
+              "id": "Pemilihan perangkat output audio (speaker, headphone, atau DAC eksternal).",
+              "en": "Audio output device selection (speakers, headphones, or an external DAC)."
+            },
+            {
+              "id": "Transisi fade antar-lagu 0–10 detik (fade out lalu fade in; bukan crossfade tumpang-tindih dan belum gapless).",
+              "en": "Fade transition between tracks, 0–10 seconds (fade out then fade in; not an overlapping crossfade and not yet gapless)."
+            },
+            {
+              "id": "Equalizer 10-band sungguhan dengan preset dan preamp (filter FIR via numpy; membutuhkan PySide6 6.8+ dan numpy, tanpa itu Equalizer dinonaktifkan dan audio diputar normal).",
+              "en": "A real 10-band Equalizer with presets and preamp (FIR filters via numpy; requires PySide6 6.8+ and numpy, otherwise the Equalizer is disabled and audio plays normally)."
+            },
+            {
+              "id": "Info teknis audio detail, misalnya 24-bit / 96 kHz • FLAC.",
+              "en": "Detailed technical audio info, for example 24-bit / 96 kHz • FLAC."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Spektrum",
+            "en": "Spectrum"
+          },
+          "items": [
+            {
+              "id": "Spektrum frekuensi FFT real-time di dialog Pengaturan Studio dan visualizer mini di samping judul lagu.",
+              "en": "Real-time FFT frequency spectrum in the Studio Settings dialog and a mini visualizer next to the track title."
+            },
+            {
+              "id": "Spektrum besar di banner detail album, setinggi area banner dengan gradasi memudar ke warna latar di bagian bawah.",
+              "en": "A large spectrum in the album detail banner, spanning the banner height with a fade into the background colour at the bottom."
+            },
+            {
+              "id": "Spektrum banner dapat diaktifkan atau dinonaktifkan lewat Pengaturan > Spektrum Audio.",
+              "en": "The banner spectrum can be turned on or off via Settings > Audio Spectrum."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Lirik",
+            "en": "Lyrics"
+          },
+          "items": [
+            {
+              "id": "Lirik tersinkronisasi waktu (.lrc) dengan sorotan baris aktif, auto-scroll halus, dan klik baris untuk melompat ke detik lagu.",
+              "en": "Time-synced lyrics (.lrc) with active-line highlighting, smooth auto-scroll, and click-a-line to seek."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Album & Navigasi",
+            "en": "Albums & Navigation"
+          },
+          "items": [
+            {
+              "id": "Pengelompokan album akurat dengan kunci komposit (Album + Album Artist / Folder) agar nama album yang sama tidak bentrok.",
+              "en": "Accurate album grouping with a composite key (Album + Album Artist / Folder) so identical album names do not collide."
+            },
+            {
+              "id": "Menu pilihan artis pada album kolaborasi dan navigasi langsung ke halaman Artis dan Genre.",
+              "en": "Artist picker menu for collaboration albums and direct navigation to the Artists and Genres pages."
+            },
+            {
+              "id": "Pengurutan kolom tabel (sorting).",
+              "en": "Table column sorting."
+            },
+            {
+              "id": "Edit metadata lagu dan album dengan penulisan tag yang aman (atomik).",
+              "en": "Song and album metadata editing with safe (atomic) tag writing."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Pemutaran & Sistem",
+            "en": "Playback & System"
+          },
+          "items": [
+            {
+              "id": "Tombol media hardware global (Windows Media Keys dan SMTC).",
+              "en": "Global hardware media keys (Windows Media Keys and SMTC)."
+            },
+            {
+              "id": "Playlist kustom, Lagu Disukai (♥), antrean drag-and-drop, serta seret-lepas file dan folder.",
+              "en": "Custom playlists, Liked Songs (♥), a drag-and-drop queue, and file/folder drag & drop."
+            },
+            {
+              "id": "Mini Player dan System Tray. Menutup jendela kini menghentikan musik dan keluar dari aplikasi; tetap berjalan di tray hanya bila diaktifkan di Pengaturan Studio.",
+              "en": "Mini Player and System Tray. Closing the window now stops the music and quits the app; staying in the tray only happens when enabled in Studio Settings."
+            },
+            {
+              "id": "Sesi terakhir (antrean, lagu, dan posisi) dipulihkan dalam keadaan jeda; musik tidak otomatis diputar saat aplikasi dibuka.",
+              "en": "The last session (queue, track, and position) is restored paused; music does not start automatically when the app opens."
+            }
+          ]
+        },
+        {
+          "title": {
+            "id": "Antarmuka",
+            "en": "Interface"
+          },
+          "items": [
+            {
+              "id": "Dua bahasa: Bahasa Indonesia dan English (Pengaturan > Bahasa).",
+              "en": "Two languages: Bahasa Indonesia and English (Settings > Language)."
+            },
+            {
+              "id": "Identitas baru theSAVE. Music, termasuk menu Info dan Catatan Rilis ini.",
+              "en": "New theSAVE. Music identity, including the Info menu and these Release Notes."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
